@@ -5,6 +5,7 @@
 **A campus-first collaboration platform that matches students to real-world projects and research using AI.**
 
 Discover teammates, get scouted for projects, and build a verifiable reputation — powered by semantic embeddings, not keyword search.
+DEPLOYED LINK : https://converge.nitilvijay.me
 
 </div>
 
